@@ -74824,5 +74824,24 @@
         "DataType": "ByteArray"
       }
     ]
+  },
+  {
+    "EcuName": "SIMK4x",
+    "Aliases": [
+      "SIMK41",
+      "SIM2K"
+    ],
+    "AccessLevel": 1,
+    "SeedLength": 2,
+    "KeyLength": 2,
+    "Provider": "HyundaiSIMKAlgo",
+    "Origin": "GKFlasher",
+    "Parameters": [
+      {
+        "Key": "K",
+        "Value": "9360",
+        "DataType": "ByteArray"
+      }
+    ]
   }
 ]
